@@ -1,0 +1,181 @@
+.entete{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 55px;
+    height: 55px;
+    border: 1px solid rgb(97, 97, 177);
+    border-radius: 12px;
+    margin-left: 130px;
+    align-items: center;
+    background-color: rgb(23, 23, 70);
+}
+
+.boite{
+    margin-top: 7px;
+    margin-left: 4px;
+    color: white;
+}
+
+.lemenu{
+    display: flex;
+    gap: 25px;
+    margin-right: 130px;
+   
+}
+ 
+.minimenu{
+    color: rgb(0, 0, 52);
+    text-decoration: none;
+}
+
+.grandrectangle1{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    height: 450px;
+    align-items: center;
+    margin-top: 20px;
+    border: 1px solid rgb(187, 187, 187);
+    border-radius: 17px;
+    background-color: rgb(241, 240, 240);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top:30px;
+}
+
+
+
+
+.petientete{
+    width: 210px;
+    height: 30px;
+    color: rgb(101, 101, 216);
+    text-align: center;
+    background-color: rgb(211, 211, 211);
+    margin-left: 30px;
+    border-radius: 30px;
+}
+
+.texte{
+    margin-left: 30px;
+    padding-top: 5px;
+}
+
+.manu{
+    color: rgb(0, 0, 52);
+    margin-left: 30px;
+}
+
+.description{
+    margin-left: 30px;
+    color: rgb(99, 99, 99);
+}
+
+.titre{
+    margin-left: 30px;
+}
+
+.bouton1{
+    width: 180px;
+    height: 35px;
+    background-color: rgb(26, 26, 78);
+    border-radius: 12px;
+    border: 1px solid rgb(101, 101, 216);
+    color: white;
+    margin-left: 30px;
+    
+}
+
+.bouton2{
+    width: 130px;
+    height: 35px;
+    margin-left: 10px;
+    border-radius: 12px;
+    border: 1px solid rgb(194, 194, 194);
+    color: rgb(30, 30, 99);
+}
+
+.dernierbloc{
+    display: flex;
+    justify-content: space-around;
+}
+
+.last{
+    width: 27%;
+    height: 65px;
+    border: 1px solid rgb(128, 128, 128);
+    margin-top: 10px;
+    margin-left: 30px;
+    border-radius: 12px;
+    background-color: rgb(245, 245, 245);
+}
+
+.second{
+    width: 39%;
+    height: 65px;
+    border: 1px solid rgb(128, 128, 128);
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 12px;
+    background-color: rgb(245, 245, 245);
+}
+
+.ndaré{
+    width: 40%;
+    height: 65px;
+    border: 1px solid rgb(128, 128, 128);
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 12px;
+    background-color: rgb(245, 245, 245);
+}
+.bounti{
+    margin-left: 10px;
+    margin-top: 10px;
+    color: rgb(50, 50, 50);
+}
+
+.first1{
+    margin-left: 7px;
+    margin-top: -20px;
+    color: rgb(74, 74, 74);
+}
+
+.grandrectangle2{
+    border: 1px solid rgb(184, 184, 184);
+    width: 35%;
+    height: 380px;
+    margin-left: 100px;
+    border-radius: 17px;
+    background-image: url(./WhatsApp\ Image\ 2026-04-14\ at\ 20.29.37.jpeg);
+    background-size: cover;
+}
+   
+
+
+.petitentete2{
+    border: 1px solid rgb(198, 198, 198);
+    width: 50%;
+    margin-left: 0px;
+    background-color: rgb(210, 230, 250);
+    border-radius: 12px;
+    margin-top: 5px;
+    opacity: 0.8;
+    transform: translate(-20px,10px);
+    padding: 5px;
+}
+
+
+.titre1{
+    margin-left: 15px;
+}
+
+.soustitre{
+    margin-left: 15px;
+    margin-top: -15px;
+}
+
